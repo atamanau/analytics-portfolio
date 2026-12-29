@@ -25,3 +25,15 @@ In the pilot, about 68% of mobile uploads that started were completed both befor
 [![Change in completions per 1,000 homepage visits by device. Policy downloads improved on both devices, while claim uploads fell on mobile relative to the comparison region.](https://raw.githubusercontent.com/atamanau/product-redesign-impact/main/figures/tasks.png)](https://github.com/atamanau/product-redesign-impact/blob/main/docs/findings.md)
 
 [Read the findings](https://github.com/atamanau/product-redesign-impact/blob/main/docs/findings.md) · [View the SQL notebook](https://github.com/atamanau/product-redesign-impact/blob/main/analysis/redesign.sql) · [Reproduce the analysis locally](https://github.com/atamanau/product-redesign-impact/blob/main/docs/setup.md)
+
+## [Does a More Prominent Resume Button Help Learners Finish a Lesson?](https://github.com/atamanau/product-experimentation)
+
+An online learning platform replaced three equally prominent links with a large **Resume lesson** button and two smaller links underneath. Over four weeks, 69,279 learners were randomly assigned to one of the two layouts. Each had seven days to finish the lesson they'd started.
+
+With the new layout, **22.94% finished the lesson, compared with 20.05% on the original**. But the share who opened a course file fell from 15.68% to 12.99%. I counted file opens regardless of how learners reached them, not just clicks on the Resources link.
+
+I'd keep the original layout. The 2.69 percentage point drop in resource access exceeded the one-point limit set before the test. I'd try putting Resources alongside the button to see whether learners can still find their files without losing the gain in lesson completion.
+
+[![The new layout increased lesson completion by 2.89 percentage points but reduced resource access by 2.69 points.](https://raw.githubusercontent.com/atamanau/product-experimentation/main/figures/outcomes.png)](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md)
+
+[Read the findings](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md) · [View the experiment plan](https://github.com/atamanau/product-experimentation/blob/main/docs/experiment.md) · [View the SQL notebook](https://github.com/atamanau/product-experimentation/blob/main/analysis/experiment.sql) · [Reproduce the analysis locally](https://github.com/atamanau/product-experimentation/blob/main/docs/data.md)
