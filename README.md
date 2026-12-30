@@ -1,6 +1,8 @@
 # Anton Atamanau | Analytics Portfolio
 
-I work in product and digital analytics, mainly with SQL, Databricks notebooks and Power BI. The case studies here are based on questions I've investigated at work. I use fictional businesses and synthetic data so I can share the analysis without disclosing employer or customer information.
+I'm a data analyst working in product analytics, digital measurement and business intelligence, mainly with SQL, Databricks notebooks and Power BI. I support five product teams. I define KPIs and tracking requirements with product owners, build the dashboards and semantic models they report from, investigate changes in their metrics and analyse A/B tests. I also guide two analysts and review their findings.
+
+The case studies here are based on questions I've investigated at work. I use fictional businesses and synthetic data so I can share the analysis without disclosing employer or customer information. Each one says what comes from my work and what was built for the portfolio, including where I used AI assistance. The SQL case studies include the query results, so you can check the figures without running anything.
 
 ## [Investigating a Decline in Website Login Rate](https://github.com/atamanau/customer-engagement-investigation)
 
@@ -8,23 +10,25 @@ At Telora, a fictional telecoms provider, the website login rate fell from **22.
 
 The biggest drop among the likely self-service campaigns was in Spanish paid search. Even if it had maintained its previous login rate, the website rate would have been just 0.02 percentage points higher. So I looked at what had brought visitors to the site in the first place.
 
-A device promotion and visits to the plan and bills pages made up a much larger share of traffic in Q1. Applying Q1 login rates to the Q2 mix of visits accounted for **4.45 of the 4.95 percentage point decline**. I wouldn't cut the campaign budget on the strength of the website figure alone.
+A device promotion and visits to the plan and bills pages made up a much larger share of traffic in Q1. Applying Q1 login rates to the Q2 mix of visits accounted for **4.45 of the 4.95 percentage point decline**. I chose those groups after exploring the data, so I repeated the split with other groupings. Those that separate campaign and landing page gave 4.3 to 4.5 points. I wouldn't cut the campaign budget on the strength of the website figure alone.
 
 [![Login rate fell from 22.12% to 17.17%. Changes in traffic mix accounted for 4.45 percentage points and changes within groups for 0.50.](https://raw.githubusercontent.com/atamanau/customer-engagement-investigation/main/analysis/login-rate-waterfall.png)](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/findings.md)
 
-[Read the findings](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/findings.md) · [View the SQL notebook](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/login_rate.sql) · [Reproduce the analysis locally](https://github.com/atamanau/customer-engagement-investigation/blob/main/docs/setup.md)
+[Read the findings](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/findings.md) · [View the SQL notebook](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/login_rate.sql) · [See the query results](https://github.com/atamanau/customer-engagement-investigation/blob/main/analysis/results.md) · [Reproduce the analysis locally](https://github.com/atamanau/customer-engagement-investigation/blob/main/docs/setup.md)
 
 ## [Did the New Homepage Make Self-Service Easier?](https://github.com/atamanau/product-redesign-impact)
 
 A motor insurer replaced 15 links on its account homepage with four task cards. In the pilot region, the median time to start a task fell from **32 to 28 seconds**. That figure left out anyone who couldn't find their task.
 
-I compared the pilot with a region that kept the original homepage. On mobile, the pilot gained 22.8 policy document downloads but lost 18.5 claim evidence uploads per 1,000 homepage visits, relative to the comparison region.
+I compared the pilot with a region that kept the original homepage. Completion was 1.53 percentage points better in the pilot, mostly because it fell in the comparison region. Sampling alone could move that figure between +0.73 and +2.33 points, so I didn't treat it as the effect of the redesign.
+
+On mobile, the pilot gained 22.8 policy document downloads but lost 18.5 claim evidence uploads per 1,000 homepage visits, relative to the comparison region.
 
 In the pilot, about 68% of mobile uploads that started were completed both before and after the release. Fewer visits reached the upload screen in the first place. I'd check whether demand for uploads changed and test moving the claims card higher on mobile before rolling out the redesign.
 
 [![Change in completions per 1,000 homepage visits by device. Policy downloads improved on both devices, while claim uploads fell on mobile relative to the comparison region.](https://raw.githubusercontent.com/atamanau/product-redesign-impact/main/figures/tasks.png)](https://github.com/atamanau/product-redesign-impact/blob/main/docs/findings.md)
 
-[Read the findings](https://github.com/atamanau/product-redesign-impact/blob/main/docs/findings.md) · [View the SQL notebook](https://github.com/atamanau/product-redesign-impact/blob/main/analysis/redesign.sql) · [Reproduce the analysis locally](https://github.com/atamanau/product-redesign-impact/blob/main/docs/setup.md)
+[Read the findings](https://github.com/atamanau/product-redesign-impact/blob/main/docs/findings.md) · [View the SQL notebook](https://github.com/atamanau/product-redesign-impact/blob/main/analysis/redesign.sql) · [See the query results](https://github.com/atamanau/product-redesign-impact/blob/main/analysis/results.md) · [Reproduce the analysis locally](https://github.com/atamanau/product-redesign-impact/blob/main/docs/setup.md)
 
 ## [Does a More Prominent Resume Button Help Learners Finish a Lesson?](https://github.com/atamanau/product-experimentation)
 
@@ -34,9 +38,11 @@ With the new layout, **22.94% finished the lesson, compared with 20.05% on the o
 
 I'd keep the original layout. The 2.69 percentage point drop in resource access exceeded the one-point limit set before the test. I'd try putting Resources alongside the button to see whether learners can still find their files without losing the gain in lesson completion.
 
+The result was easy to call because the effects were large. When I reviewed the plan afterwards, a true gain of 0.75 points, the minimum the rule required, would have passed in only half of tests. I'd size the next test on the decision rule.
+
 [![The new layout increased lesson completion by 2.89 percentage points but reduced resource access by 2.69 points.](https://raw.githubusercontent.com/atamanau/product-experimentation/main/figures/outcomes.png)](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md)
 
-[Read the findings](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md) · [View the experiment plan](https://github.com/atamanau/product-experimentation/blob/main/docs/experiment.md) · [View the SQL notebook](https://github.com/atamanau/product-experimentation/blob/main/analysis/experiment.sql) · [Reproduce the analysis locally](https://github.com/atamanau/product-experimentation/blob/main/docs/data.md)
+[Read the findings](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md) · [View the experiment plan](https://github.com/atamanau/product-experimentation/blob/main/docs/experiment.md) · [View the SQL notebook](https://github.com/atamanau/product-experimentation/blob/main/analysis/experiment.sql) · [See the query results](https://github.com/atamanau/product-experimentation/blob/main/analysis/results.md) · [Reproduce the analysis locally](https://github.com/atamanau/product-experimentation/blob/main/docs/data.md)
 
 ## [Travel Extras | Power BI Performance Dashboard](https://github.com/atamanau/product-performance-dashboard)
 
