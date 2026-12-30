@@ -37,3 +37,13 @@ I'd keep the original layout. The 2.69 percentage point drop in resource access 
 [![The new layout increased lesson completion by 2.89 percentage points but reduced resource access by 2.69 points.](https://raw.githubusercontent.com/atamanau/product-experimentation/main/figures/outcomes.png)](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md)
 
 [Read the findings](https://github.com/atamanau/product-experimentation/blob/main/docs/findings.md) · [View the experiment plan](https://github.com/atamanau/product-experimentation/blob/main/docs/experiment.md) · [View the SQL notebook](https://github.com/atamanau/product-experimentation/blob/main/analysis/experiment.sql) · [Reproduce the analysis locally](https://github.com/atamanau/product-experimentation/blob/main/docs/data.md)
+
+## [Travel Extras | Power BI Performance Dashboard](https://github.com/atamanau/product-performance-dashboard)
+
+A fictional European coach operator sold **11.7% more tickets** in 2025, but revenue from extras grew by only **2.9%**. I built a three-page Power BI report to check which services passengers could buy, how often they bought them and how much of the checkout journey was visible in the website data.
+
+[![Power BI sales overview for 2025: 56,467 paid tickets, EUR 142,431 in extra revenue and EUR 2.52 per ticket.](https://raw.githubusercontent.com/atamanau/product-performance-dashboard/main/figures/sales-overview.png)](https://github.com/atamanau/product-performance-dashboard)
+
+In Germany and the Netherlands, the share of tickets eligible for a bicycle space fell from 57.75% to 41.27%. Among passengers who could buy one, the purchase rate barely changed, from 8.78% to 8.67%. I'd check capacity by departure before changing the price.
+
+[Read the findings](https://github.com/atamanau/product-performance-dashboard/blob/main/docs/findings.md) · [Explore the DAX measures](https://github.com/atamanau/product-performance-dashboard/blob/main/powerbi/Travel%20Extras.SemanticModel/definition/tables/Metrics.tmdl) · [Open the report locally](https://github.com/atamanau/product-performance-dashboard/blob/main/powerbi/README.md#refresh-locally)
