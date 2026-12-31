@@ -53,3 +53,13 @@ A fictional European coach operator sold **11.7% more tickets** in 2025, but rev
 In Germany and the Netherlands, the share of tickets eligible for a bicycle space fell from 57.75% to 41.27%. Among passengers who could buy one, the purchase rate barely changed, from 8.78% to 8.67%. I'd check capacity by departure before changing the price.
 
 [Read the findings](https://github.com/atamanau/product-performance-dashboard/blob/main/docs/findings.md) · [Explore the DAX measures](https://github.com/atamanau/product-performance-dashboard/blob/main/powerbi/Travel%20Extras.SemanticModel/definition/tables/Metrics.tmdl) · [Open the report locally](https://github.com/atamanau/product-performance-dashboard/blob/main/powerbi/README.md#refresh-locally)
+
+## [Buy again: is the shortcut worth keeping?](https://github.com/atamanau/feature-adoption-analysis)
+
+A fictional office supplies retailer added a **Buy again** card to its business customers' order history. Buyers used it for 19.6% of eligible coffee offers but only 9.4% of toner offers. Toner is reordered less often, though. Among products that were reordered, the card handled 43.5% of coffee orders and 40.5% of toner orders.
+
+I put a value on the orders using fictional prices and margins. A toner reorder is worth almost five times a coffee one, so toner carried **49.4% of the contribution** that went through the card. The card handled EUR 61,714 over the pilot and pays for its upkeep if 4.5% of that was genuinely additional. A test with the pilot's accounts couldn't detect an effect that small, so I'd keep the card as a judgement and trace mobile clicks before paying for a basket fix.
+
+[![Verified Buy again purchases as a share of eligible offers and as a share of paid reorders. Coffee and toner differ much less on the second measure.](https://raw.githubusercontent.com/atamanau/feature-adoption-analysis/main/figures/products.png)](https://github.com/atamanau/feature-adoption-analysis/blob/main/docs/findings.md)
+
+[Read the findings](https://github.com/atamanau/feature-adoption-analysis/blob/main/docs/findings.md) · [View the SQL notebook](https://github.com/atamanau/feature-adoption-analysis/blob/main/analysis/adoption.sql) · [See the query results](https://github.com/atamanau/feature-adoption-analysis/blob/main/analysis/results.md) · [Check the decision sizing](https://github.com/atamanau/feature-adoption-analysis/blob/main/analysis/sizing.py)
